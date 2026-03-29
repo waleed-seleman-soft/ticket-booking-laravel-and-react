@@ -90,7 +90,7 @@ React Frontend -> Laravel REST API -> MySQL Database
 ## Project Structure
 
 ### Frontend (React)
-src/
+src/: 
 ─ pages/
 ─ components/
 ─ services/
@@ -100,7 +100,7 @@ src/
 
 ### Backend (Laravel)
 
-app/
+app/:
 ─ Models/
 ─ Http/Controllers/
 ─ Http/Requests/
